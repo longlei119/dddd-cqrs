@@ -1,0 +1,9 @@
+com\ecommerce\infrastructure\repository\JpaOrderQueryService.class
+com\ecommerce\infrastructure\repository\JpaOrderRepository$1.class
+com\ecommerce\infrastructure\persistence\OrderEntity.class
+com\ecommerce\infrastructure\messaging\OrderEventHandler.class
+com\ecommerce\infrastructure\persistence\OrderJpaRepository.class
+com\ecommerce\infrastructure\messaging\SpringDomainEventPublisher.class
+com\ecommerce\infrastructure\persistence\OrderItemEntity.class
+com\ecommerce\infrastructure\persistence\OrderStatusEntity.class
+com\ecommerce\infrastructure\repository\JpaOrderRepository.class

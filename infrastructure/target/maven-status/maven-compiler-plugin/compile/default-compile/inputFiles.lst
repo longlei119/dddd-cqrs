@@ -1,0 +1,8 @@
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\persistence\OrderStatusEntity.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\persistence\OrderJpaRepository.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\repository\JpaOrderRepository.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\messaging\OrderEventHandler.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\messaging\SpringDomainEventPublisher.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\persistence\OrderEntity.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\persistence\OrderItemEntity.java
+G:\spring-ai-all\ecommerce-ddd-clean\infrastructure\src\main\java\com\ecommerce\infrastructure\repository\JpaOrderQueryService.java

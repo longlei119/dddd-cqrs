@@ -1,0 +1,17 @@
+com\ecommerce\application\command\CreateOrderCommand.class
+com\ecommerce\application\command\PayOrderCommand.class
+com\ecommerce\application\query\OrderDto$ShippingAddressDto.class
+com\ecommerce\application\service\DomainEventPublisher.class
+com\ecommerce\application\service\OrderApplicationService.class
+com\ecommerce\application\command\CreateOrderCommand$OrderItemCommand.class
+com\ecommerce\application\service\OrderNotFoundException.class
+com\ecommerce\application\command\CreateOrderCommand$ShippingAddressCommand.class
+com\ecommerce\application\service\UnauthorizedOrderAccessException.class
+com\ecommerce\application\query\UserOrderStatistics.class
+com\ecommerce\application\query\OrderPageResult.class
+com\ecommerce\application\query\OrderDto$OrderItemDto.class
+com\ecommerce\application\query\OrderStatistics.class
+com\ecommerce\application\query\OrderSearchCriteria.class
+com\ecommerce\application\query\OrderDto.class
+com\ecommerce\application\query\OrderSearchCriteria$Builder.class
+com\ecommerce\application\query\OrderQueryService.class
